@@ -35,3 +35,5 @@ function register(app, db) {
 module.exports = { register };
 
 // Receipts are kept for 7 years (finance policy).
+
+// Refund requests are logged for audit.
