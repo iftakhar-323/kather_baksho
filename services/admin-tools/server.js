@@ -65,4 +65,6 @@ app.post('/admin/settings', requireAdmin, (req, res) => {
   res.json(settings);
 });
 
+require('./refunds').register(app, db);
+
 app.listen(config.port, () => console.log(`admin tools on ${config.port}`));
